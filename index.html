@@ -10,9 +10,24 @@ title: Home
     Prior to coming to KAIST, I received my Bachelor's degree in Electrical Engineering and Computer Science from Gwangju Institute of Science and Technology (GIST).
   </p> 
   <p>
-    Mostly running and sometimes swimming.
+    Mostly BJJ, occasionally running & swimming.
   </p>
-  
+
+</div>
+
+<!-- ========== NEWS ========== -->
+<div class="docs-section" id="news">
+  <h4>News</h4>
+  <div class="news-box">
+    <ul class="news-list">
+      {% for item in site.data.news.news %}
+      <li>
+        <span class="news-date">{{ item.date }}</span>
+        <span class="news-text">{{ item.text }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
 </div>
 
 <!--
