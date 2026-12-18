@@ -1,0 +1,12 @@
+# Newest first. `text` accepts inline HTML (links, <b>, etc.).
+news:
+  
+  - date: "May 2026"
+    text: "PICon has been accepted to ICLR 2027!"
+
+  - date: "May 2026"
+    text: "Our paper on reasoning-intensive consistency verification between clinical notes and structured EHR tables is out on <a href=\"https://arxiv.org/abs/2605.26463\" target=\"_blank\">arXiv</a>."
+
+  - date: "Mar 2026"
+    text: "<b>PICon</b>, a multi-turn interrogation framework for evaluating persona agent consistency, is out on <a href=\"https://arxiv.org/abs/2603.25620\" target=\"_blank\">arXiv</a>. Check out the <a href=\"https://kaist-edlab.github.io/picon/\" target=\"_blank\">demo</a>."
+

@@ -52,6 +52,34 @@ h4 {
 .image {
   text-align: center; }
 
+/*  ================ News styling  ================ */
+.news-box {
+  max-height: 22rem;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  padding: 1.2rem 1.6rem;
+}
+.news-list {
+  list-style: none;
+  margin: 0;
+}
+.news-list li {
+  display: flex;
+  margin-bottom: 0.8rem;
+}
+.news-list li:last-child {
+  margin-bottom: 0;
+}
+.news-date {
+  flex: 0 0 9rem;
+  font-weight: 600;
+  color: #555;
+}
+.news-text {
+  flex: 1;
+}
+
 /*  ================ Project styling  ================ */
 .project-container {
   margin-bottom: 30px;
