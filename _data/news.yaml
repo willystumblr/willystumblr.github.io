@@ -2,7 +2,7 @@
 news:
   
   - date: "May 2026"
-    text: "PICon has been accepted to ICLR 2027!"
+    text: "<b>PICon</b> has been accepted to <b>ICLR 2027!</b>"
 
   - date: "May 2026"
     text: "Our paper on reasoning-intensive consistency verification between clinical notes and structured EHR tables is out on <a href=\"https://arxiv.org/abs/2605.26463\" target=\"_blank\">arXiv</a>."
