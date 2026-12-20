@@ -1,7 +1,7 @@
 # Newest first. `text` accepts inline HTML (links, <b>, etc.).
 news:
   
-  - date: "May 2026"
+  - date: "Dec 2026"
     text: "<b>PICon</b> has been accepted to <b>ICLR 2027!</b>"
 
   - date: "May 2026"
